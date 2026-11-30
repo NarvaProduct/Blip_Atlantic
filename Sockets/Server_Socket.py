@@ -1,16 +1,19 @@
 import socket
 
-# This a the line that creates the server socket
+# Creating the server socket
 serversocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
 # This creates IP and Port Variable as one argument 
 addressport = ("127.0.0.1", 9900)
 
-# Creating the Bind
+# Creating the Bind method
 serversocket.bind(addressport)
 
-# Creating the Sockets Listen
+# Creating the Sockets Listen method
 serversocket.listen()
 
-# This is a test print to confirm the socket is created
-print (serversocket)
+# Creating the Accept method
+connection, address = serversocket.accept()
+
+# This is a test print to confirm the socket is working as expected
+print (address)
