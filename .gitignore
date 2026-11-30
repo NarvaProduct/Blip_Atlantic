@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# C build output
+build/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+
+# KiCad backups, caches, and lock files
+*-backups/
+_autosave-*
+\#auto_saved_files#
+fp-info-cache
+*.kicad_prl
+*.lck
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
