@@ -9,5 +9,8 @@ addressport = ("127.0.0.1", 9900)
 # Creating the Bind
 serversocket.bind(addressport)
 
+# Creating the Sockets Listen
+serversocket.listen()
+
 # This is a test print to confirm the socket is created
 print (serversocket)
